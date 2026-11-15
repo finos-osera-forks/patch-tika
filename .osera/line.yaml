@@ -1,0 +1,9 @@
+# Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
+line: tika-1.28
+repository: patch-tika
+members:
+  - org.apache.tika:tika-core
+  - org.apache.tika:tika-app
+  - org.apache.tika:tika-eval
+  - org.apache.tika:tika-translate
+  - org.apache.tika:tika-parent
